@@ -1,0 +1,47 @@
+{
+  "folders": [
+    {
+      "name": "TWSBR-LQR (firmware)",
+      "path": "."
+    },
+    {
+      "name": "TWSBR-LQR Shinta (MATLAB design)",
+      "path": "../../TWSBR-LQR Shinta"
+    },
+    {
+      "name": "MATLAB (shared tools)",
+      "path": "../../MATLAB"
+    },
+    {
+      "name": "Data2 (recordings)",
+      "path": "../../Data2"
+    },
+    {
+      "name": "TWSBR-Identification (reference, read-only)",
+      "path": "../TWSBR-Identification"
+    }
+  ],
+  "settings": {
+    "files.readonlyInclude": {
+      "**/TWSBR-Identification/**": true
+    },
+    "search.exclude": {
+      "**/build": true
+    },
+    "files.watcherExclude": {
+      "**/build/**": true
+    },
+    "idf.extensionActivationMode": "always",
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.autoSelectActiveFolder": false
+  },
+  "extensions": {
+    "recommendations": [
+      "espressif.esp-idf-extension",
+      "ms-vscode.cpptools",
+      "mathworks.language-matlab"
+    ]
+  }
+}
